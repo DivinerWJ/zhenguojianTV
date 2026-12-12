@@ -1,0 +1,72 @@
+{
+  "algorithm": "aes-256-gcm",
+  "digest": "b14cc13a34a64018cc587ff68ad58932ecef60164d0ca299869ee950aecc8d32",
+  "generatedAt": "2026-12-12T10:24:33Z",
+  "sources": {
+    "51duanju": {
+      "count": 58,
+      "file": "sources/51duanju.json.enc",
+      "sha256": "2da7a36688ff7b814ce63e4e39169a383e8bc0c7137996f3eca536574353f0a5",
+      "truncated": false
+    },
+    "cloudfront": {
+      "count": 531,
+      "file": "sources/cloudfront.json.enc",
+      "sha256": "0d9e73d9349710b995f4af2545b4c867c4ef4005e0965baa96dd3e6bae86db01"
+    },
+    "ezdmw": {
+      "count": 1385,
+      "file": "sources/ezdmw.json.enc",
+      "sha256": "3afd860e89abe76486bd0c1f3e9718413a574c5928c7a8b9cad622d63741d5cb",
+      "truncated": false
+    },
+    "hema": {
+      "count": 23011,
+      "file": "sources/hema.json.enc",
+      "sha256": "e3e673ebf3245d8db3d4585cadcd824599e8f5d7fe331fcae789e0bc991eaf6e",
+      "truncated": false
+    },
+    "hongguo": {
+      "count": 24258,
+      "file": "sources/hongguo.json.enc",
+      "sha256": "21e01fa38c518ca64428a15a88f3676ca5574623d23c59f1459f09426a65bc93"
+    },
+    "huaguo": {
+      "count": 108,
+      "file": "sources/huaguo.json.enc",
+      "sha256": "2be0d0c355c00b37cd82765e6bf2309ef66e3e74eea5c8921d50d2117ef64ce5",
+      "truncated": false
+    },
+    "huangdou": {
+      "count": 6142,
+      "file": "sources/huangdou.json.enc",
+      "sha256": "9412d2273f1101d338d3cdb99c7c137a911103eba778a56c97d03da21ab79a8f"
+    },
+    "huangguo-video": {
+      "count": 2719,
+      "file": "sources/huangguo-video.json.enc",
+      "sha256": "7edeadb06fc05bc2a84f4dfc183f3f9d2bc25a33935fec133b6f317a387e6de8"
+    },
+    "huangguoai": {
+      "count": 325,
+      "file": "sources/huangguoai.json.enc",
+      "sha256": "0c42b47295de18f2912551d5a3d8ab8e9cad42d5edd941a7bec762f0970a2d41"
+    },
+    "huangju": {
+      "count": 4730,
+      "file": "sources/huangju.json.enc",
+      "sha256": "660ea687403a6d365d6cfd498cc5be2b6b0f9e5587ea18437c41a96ee5fb9af1"
+    },
+    "sorani": {
+      "count": 4777,
+      "file": "sources/sorani.json.enc",
+      "sha256": "74e696e13fc0c6b0af87d6afd3539a3ce997f7f2f25880d6823e3d5a354fc7de"
+    },
+    "yeguo": {
+      "count": 1881,
+      "file": "sources/yeguo.json.enc",
+      "sha256": "2f289edad8a271205fffec5042e25ca0d141f7a556bbb2f35ed13ee27bcefd5f"
+    }
+  },
+  "version": 1
+}
